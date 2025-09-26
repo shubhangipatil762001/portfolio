@@ -15,7 +15,7 @@ function Navbar() {
     }}>
       <h2>My Portfolio</h2>
       <div style={{ display: "flex", gap: "20px" }}>
-        <a href="#home" style={{ color: "white", textDecoration: "none" }}>Home</a>
+        <a href="#home" style={{ color: "black", textDecoration: "none" }}>Home</a>
         <a href="#about" style={{ color: "white", textDecoration: "none" }}>About</a>
         <a href="#skills" style={{ color: "white", textDecoration: "none" }}>Skills</a>
         <a href="#projects" style={{ color: "white", textDecoration: "none" }}>Projects</a>

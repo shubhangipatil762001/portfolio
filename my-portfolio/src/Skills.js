@@ -109,12 +109,12 @@ export default function Skills() {
         }
            body.dark .skill-card {
            background: #1e293b;
-           color: #38bdf8;
+           color: #38bdf8; 
            border: 2px solid #0ea5e9;
-}
-body.dark .skill-card:hover {
-  background: linear-gradient(135deg, #0ea5e9, #38bdf8);
-  color: white;
+        }
+           body.dark .skill-card:hover {
+          background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+          color: white;
      }
  
       `}</style>

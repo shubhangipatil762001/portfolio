@@ -165,7 +165,8 @@ export default function Hero() {
             width: 200px;
             height: 200px;
           }
-        }
+        }    
+           
       `}</style>
     </>
   );

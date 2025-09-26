@@ -16,6 +16,11 @@ export default function Footer() {
           margin-top: 40px;
           font-weight: 500;
         }
+          body.dark .footer-section {
+          background: #111827;
+          color: #d1d5db;
+        }
+
       `}</style>
     </>
   );
